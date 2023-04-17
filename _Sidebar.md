@@ -11,4 +11,17 @@
 ## CRAN: The official repository of R packages, featuring documentation, tutorials, and community resources. 
 ## Advanced R: A free online book by Hadley Wickham that provides an advanced introduction to R programming. 
 # Machine Learning
+## Machine Learning Mastery: A website that offers a variety of machine learning tutorials, courses, and resources for all levels of experience.
+## Kaggle: A platform for machine learning competitions, datasets, and community forums.
+## Towards Data Science: A platform for data science articles, tutorials, and community discussions.
+## AI Weekly: A weekly newsletter featuring the latest artificial intelligence news, articles, and resources.
+## Google AI Blog: A blog featuring the latest machine learning research and updates from Google.
+## Additionally, following relevant social media accounts, joining relevant forums or groups, and attending relevant conferences or events can also be helpful in staying up-to-date with the latest developments and resources in machine learning. Some relevant accounts to follow on social media include:
+
+* @kdnuggets on Twitter
+* @machinelearnflx on Twitter
+* @DeepMindAI on Twitter
+* @facebookai on Twitter
+* @OpenAI on Twitter
+## Attending conferences and events like the NeurIPS, ICML, and MLconf can also be valuable in staying up-to-date with the latest research and trends in machine learning.
 ## Deep Learning
