@@ -5,8 +5,10 @@
 ## Python.org: The official website for the Python programming language, featuring documentation, tutorials, and community resources. 
 ## Python for Data Science Handbook: A free online book by Jake VanderPlas that provides an introduction to Python for data science.
 # R
-R Weekly: A weekly newsletter featuring the latest R news, articles, and resources. 
-R-bloggers: A website with a variety of R tutorials, articles, and courses for all levels of experience. 
-RStudio Community: An online community of R users and developers, featuring forums, articles, and tutorials. CRAN: The official repository of R packages, featuring documentation, tutorials, and community resources. Advanced R: A free online book by Hadley Wickham that provides an advanced introduction to R programming. 
+## R Weekly: A weekly newsletter featuring the latest R news, articles, and resources. 
+## R-bloggers: A website with a variety of R tutorials, articles, and courses for all levels of experience. 
+## RStudio Community: An online community of R users and developers, featuring forums, articles, and tutorials. 
+## CRAN: The official repository of R packages, featuring documentation, tutorials, and community resources. 
+## Advanced R: A free online book by Hadley Wickham that provides an advanced introduction to R programming. 
 # Machine Learning
 ## Deep Learning
