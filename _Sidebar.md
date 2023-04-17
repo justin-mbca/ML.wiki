@@ -10,6 +10,23 @@
 ## RStudio Community: An online community of R users and developers, featuring forums, articles, and tutorials. 
 ## CRAN: The official repository of R packages, featuring documentation, tutorials, and community resources. 
 ## Advanced R: A free online book by Hadley Wickham that provides an advanced introduction to R programming. 
+
+# Math resources for Machine Learning
+
+Here are some math online resources that can help you understand the math concepts underlying machine learning:
+
+## Khan Academy: This free online resource offers a wide range of math courses, including linear algebra, calculus, and statistics, which are all essential to machine learning.
+
+## MIT OpenCourseWare: MIT offers free online courses on math topics that are relevant to machine learning, such as probability and statistics, linear algebra, and differential equations.
+
+## Coursera: Coursera offers online courses on various math topics, including linear algebra, calculus, and probability theory. These courses are taught by top instructors from leading universities.
+
+## edX: edX offers free online courses on various math topics, including linear algebra, probability, and statistics. These courses are taught by top instructors from leading universities around the world.
+
+## Math Stack Exchange: This online community is a great resource for asking and answering math-related questions. You can get answers to your questions and learn from other people's questions and answers.
+
+## YouTube: There are many YouTube channels that offer math tutorials on various topics relevant to machine learning, such as calculus, linear algebra, and probability theory.
+
 # Machine Learning
 ## Machine Learning Mastery: A website that offers a variety of machine learning tutorials, courses, and resources for all levels of experience.
 ## Kaggle: A platform for machine learning competitions, datasets, and community forums.
