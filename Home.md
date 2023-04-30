@@ -1,13 +1,5 @@
-**Table of Contents**
-* [Heading 1](#heading-1)
-* [Heading 2](#heading-2)
-* [Heading 3](#heading-3)
 
-<a name="heading-1">
-testing heading 1
-</a>
-
-Here are some daily Python and R programming resources you can follow:
+<a name="h_python">
 
 # Python:
 
@@ -16,6 +8,11 @@ Here are some daily Python and R programming resources you can follow:
 * PyCoder's Weekly: A weekly Python newsletter featuring the latest Python news, articles, and tutorials.
 * Python.org: The official website for the Python programming language, featuring documentation, tutorials, and community resources.
 * Python for Data Science Handbook: A free online book by Jake VanderPlas that provides an introduction to Python for data science.
+
+
+</a>
+
+<a name="R_python">
 # R:
 
 * R Weekly: A weekly newsletter featuring the latest R news, articles, and resources.
@@ -35,6 +32,7 @@ Here are some daily Python and R programming resources you can follow:
 * Forecasting: Principles and Practice - This book by Rob J Hyndman and George Athanasopoulos provides an introduction to time series forecasting using R.
 * Introduction to Probability and Statistics Using R - This book by G. Jay Kerns provides an introduction to probability and statistics, with examples and exercises in R.
 * Applied Spatial Data Analysis with R - This book by Roger Bivand, Edzer Pebesma, and Virgilio Gómez-Rubio provides an introduction to spatial data analysis, with examples and exercises in R.
+</a>
 
 # Machine Learning
 
