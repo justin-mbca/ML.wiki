@@ -11,6 +11,7 @@
 </a>
 
 <a name="R_python">
+
 # R:
 
 * R Weekly: A weekly newsletter featuring the latest R news, articles, and resources.
@@ -19,6 +20,7 @@
 * CRAN: The official repository of R packages, featuring documentation, tutorials, and community resources.
 * Advanced R: A free online book by Hadley Wickham that provides an advanced introduction to R programming.
 * In addition to these resources, following relevant social media accounts, joining relevant forums or groups, and attending relevant conferences or events can also be helpful in staying up-to-date with the latest developments and resources in Python and R programming.
+
 ## R free books
 * R for Data Science - This is a popular book by Hadley Wickham and Garrett Grolemund that provides an introduction to data science using R.
 * Advanced R - This book by Hadley Wickham provides a more in-depth exploration of R programming, including object-oriented programming, functional programming, and performance tuning.
@@ -33,6 +35,7 @@
 </a>
 
 <a name="h_ML"> 
+
 # Machine Learning
 
 Here are some daily machine learning resources you can follow:
