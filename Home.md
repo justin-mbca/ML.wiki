@@ -1,4 +1,3 @@
-
 <a name="h_python">
 
 # Python:
@@ -8,7 +7,6 @@
 * PyCoder's Weekly: A weekly Python newsletter featuring the latest Python news, articles, and tutorials.
 * Python.org: The official website for the Python programming language, featuring documentation, tutorials, and community resources.
 * Python for Data Science Handbook: A free online book by Jake VanderPlas that provides an introduction to Python for data science.
-
 
 </a>
 
@@ -34,6 +32,7 @@
 * Applied Spatial Data Analysis with R - This book by Roger Bivand, Edzer Pebesma, and Virgilio Gómez-Rubio provides an introduction to spatial data analysis, with examples and exercises in R.
 </a>
 
+<a name="h_ML"> 
 # Machine Learning
 
 Here are some daily machine learning resources you can follow:
@@ -51,3 +50,4 @@ Additionally, following relevant social media accounts, joining relevant forums 
 @facebookai on Twitter
 @OpenAI on Twitter
 Attending conferences and events like the NeurIPS, ICML, and MLconf can also be valuable in staying up-to-date with the latest research and trends in machine learning.
+</a>
