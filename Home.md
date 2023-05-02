@@ -66,3 +66,13 @@ Attending conferences and events like the NeurIPS, ICML, and MLconf can also be 
 ![Drug discovery workflow](https://user-images.githubusercontent.com/4998267/235032124-83820e53-6125-4694-9e01-2142e3b44323.png)
 
 </a>
+
+<a name="h_CloudDS">
+As a data scientist, you may be interested in learning about the various cloud platforms that offer big data and machine learning services. Here are some suggestions on which platform to start with for learning:
+
+1. Azure: Azure offers a variety of big data and machine learning services, including Azure Databricks, Azure HDInsight, and Azure Machine Learning. These services allow you to build and manage big data solutions, run machine learning experiments, and deploy machine learning models to production. Azure also provides integration with other Microsoft technologies such as Power BI and SQL Server.
+1. AWS: AWS offers a range of big data and machine learning services, including Amazon EMR, Amazon SageMaker, and Amazon Redshift. These services allow you to process and analyze large datasets, build and train machine learning models, and deploy them to production. AWS also provides integration with popular tools such as Jupyter Notebook and Apache Zeppelin.
+1. Google Cloud: Google Cloud offers a variety of big data and machine learning services, including BigQuery, Cloud Dataproc, and Cloud AI Platform. These services allow you to manage and analyze large datasets, build and train machine learning models, and deploy them to production. Google Cloud also provides integration with popular machine learning libraries such as TensorFlow and scikit-learn.
+
+All three cloud platforms offer extensive documentation, tutorials, and training materials for their big data and machine learning services. You may want to consider your existing skills, the types of projects you want to work on, and the community support available for each platform when making your decision.
+</a>
