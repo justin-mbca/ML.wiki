@@ -81,6 +81,28 @@
 
 </a>
 
+<a name="h_Rclass">
+
+## R Class
+
+* In R, you can use defined class types to define your own objects with specific attributes and methods. Here are some examples of when you might want to use defined class types:
+
+* When you want to create complex data structures that are not easily represented as lists or data frames.
+* When you want to enforce specific behaviors or constraints on an object.
+* When you want to reuse code by defining functions that can be applied to different object types.
+* When you want to encapsulate data and functionality into a single object.
+* Some examples of defined class types in R include S3, S4, and reference classes. The choice of which class type to use depends on your specific needs and preferences.
+
+* S3 classes are the simplest and most widely used class type in R. They are easy to define and use, and are often used to create objects with specific attributes that are easily manipulated using built-in R functions.
+
+* S4 classes are more complex than S3 classes, and are typically used for more complicated objects that require stricter type checking and validation.
+
+* Reference classes are the most advanced class type in R, and are typically used for creating complex objects with complex functionality and behaviors. They are similar to traditional object-oriented programming languages, and are often used in large-scale software development projects.
+
+* In general, the decision of when to use functions vs classes in R depends on the complexity of your data and the functionality you want to build. For simpler tasks, functions may be sufficient. However, for more complex tasks that require data encapsulation and/or multiple related methods, classes may be a better option.
+
+</a>
+
 <a name="h_ML"> 
 
 # Machine Learning
