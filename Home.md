@@ -36,7 +36,7 @@
 
 <a name="h_Rshiny">
 
-# How to organize R shiny app (modularized)
+## How to organize R shiny app (modularized)
 
 * In order to organize an R Shiny application, you can follow some best practices that can help to improve the user experience and make the application more maintainable. Here are some suggestions:
 
