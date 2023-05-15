@@ -117,11 +117,12 @@ Here are some daily machine learning resources you can follow:
 * Additionally, following relevant social media accounts, joining relevant forums or groups, and attending relevant conferences or events can also be helpful in staying up-to-date with the latest developments and resources in machine learning. 
 * Some relevant accounts to follow on social media include:
 
-@kdnuggets on Twitter
-@machinelearnflx on Twitter
-@DeepMindAI on Twitter
-@facebookai on Twitter
-@OpenAI on Twitter
+* @kdnuggets on Twitter
+* @machinelearnflx on Twitter
+* @DeepMindAI on Twitter
+* @facebookai on Twitter
+* @OpenAI on Twitter
+
 Attending conferences and events like the NeurIPS, ICML, and MLconf can also be valuable in staying up-to-date with the latest research and trends in machine learning.
 </a>
 
