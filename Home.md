@@ -126,6 +126,26 @@ Here are some daily machine learning resources you can follow:
 Attending conferences and events like the NeurIPS, ICML, and MLconf can also be valuable in staying up-to-date with the latest research and trends in machine learning.
 </a>
 
+<a name="h_AIML_application">
+Applying and developing artificial intelligence and machine learning (**AI/ML**) approaches on **pharmaceutical research datasets** can offer valuable insights and facilitate **drug discovery and development** processes. Here are some commonly used AI/ML techniques and their applications in the context of pharmaceutical research datasets:
+
+* **Classification**: Classification algorithms can be used to predict categorical outcomes or group samples based on their characteristics. For example, you can use classification models to predict compound activity (e.g., active or inactive), therapeutic class, or toxicity based on various features and descriptors of the compounds.
+
+* **Clustering**: Clustering algorithms can identify groups or patterns within datasets without predefined labels. In pharmaceutical research, clustering can be applied to group compounds with similar properties or identify distinct clusters of patients based on molecular or clinical features.
+
+* Machine Learning: **Machine learning algorithms**, such as random forests, support vector machines (SVM), or gradient boosting, can be employed for tasks such as **feature selection, regression, and prediction**. These algorithms can help build predictive models based on input features and target variables, enabling tasks such as **compound potency prediction or property estimation**.
+
+* Deep Learning: **Deep learning techniques**, including convolutional neural networks (CNNs) and recurrent neural networks (RNNs), have gained popularity in pharmaceutical research. They can be utilized for tasks such as **image analysis, molecular structure prediction**, and **text mining from scientific literature**.
+
+* ?Feature Engineering: Feature engineering involves extracting meaningful and informative features from raw data. In pharmaceutical research, it may involve transforming molecular structures into relevant descriptors or extracting relevant features from text data, such as identifying drug-drug interactions from biomedical literature.
+
+* **Dimensionality Reduction**: Techniques like principal component analysis (PCA) or t-distributed stochastic neighbor embedding (t-SNE) can help reduce the dimensionality of high-dimensional datasets, enabling **visualization and interpretation **of complex data patterns.
+
+* Model Interpretation: Interpretable machine learning methods, such as decision trees or rule-based models, can provide insights into the underlying relationships and decision-making processes of the models. This is particularly important in pharmaceutical research to gain trust, understand feature importance, and comply with regulatory requirements.
+
+* To apply and develop AI/ML approaches on pharmaceutical research datasets, it is essential to have a strong understanding of the data, domain knowledge, and appropriate evaluation metrics. Additionally, keeping up with the latest advancements and research in AI/ML methods for pharmaceutical applications can help in selecting appropriate techniques and achieving meaningful results.
+</a>
+
 <a name="h_AIDrug">
 
 # AI Drug Discovery
