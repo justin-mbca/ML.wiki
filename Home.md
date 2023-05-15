@@ -192,6 +192,9 @@ Please note that these are just a few examples, and there are numerous other art
 </a>
 
 <a name="h_CloudDS">
+
+## Cloud platforms for Data Scientist
+
 As a data scientist, you may be interested in learning about the various cloud platforms that offer big data and machine learning services. Here are some suggestions on which platform to start with for learning:
 
 1. Azure: Azure offers a variety of big data and machine learning services, including Azure Databricks, Azure HDInsight, and Azure Machine Learning. These services allow you to build and manage big data solutions, run machine learning experiments, and deploy machine learning models to production. Azure also provides integration with other Microsoft technologies such as Power BI and SQL Server.
