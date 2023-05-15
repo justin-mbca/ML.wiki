@@ -35,6 +35,7 @@
 </a>
 
 <a name="h_Rshiny">
+# How to organize R shiny app (modularized)
 * In order to organize an R Shiny application, you can follow some best practices that can help to improve the user experience and make the application more maintainable. Here are some suggestions:
 
 * Use a modular design approach: Organize the application into smaller, reusable components (modules) that perform specific tasks. This can help to simplify the code and make it easier to maintain and update.
