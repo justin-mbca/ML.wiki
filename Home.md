@@ -127,6 +127,9 @@ Attending conferences and events like the NeurIPS, ICML, and MLconf can also be 
 </a>
 
 <a name="h_AIML_application">
+
+## AI and Machine Learning Application
+
 Applying and developing artificial intelligence and machine learning (**AI/ML**) approaches on **pharmaceutical research datasets** can offer valuable insights and facilitate **drug discovery and development** processes. Here are some commonly used AI/ML techniques and their applications in the context of pharmaceutical research datasets:
 
 * **Classification**: Classification algorithms can be used to predict categorical outcomes or group samples based on their characteristics. For example, you can use classification models to predict compound activity (e.g., active or inactive), therapeutic class, or toxicity based on various features and descriptors of the compounds.
