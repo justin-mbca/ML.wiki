@@ -34,6 +34,32 @@
 * Applied Spatial Data Analysis with R - This book by Roger Bivand, Edzer Pebesma, and Virgilio Gómez-Rubio provides an introduction to spatial data analysis, with examples and exercises in R.
 </a>
 
+<a name="h_Rshiny">
+* In order to organize an R Shiny application, you can follow some best practices that can help to improve the user experience and make the application more maintainable. Here are some suggestions:
+
+* Use a modular design approach: Organize the application into smaller, reusable components (modules) that perform specific tasks. This can help to simplify the code and make it easier to maintain and update.
+
+* Separate the UI and server logic: Divide the application into two parts, the user interface (UI) and the server logic. This can help to keep the code organized and easier to understand.
+
+* Use a consistent style: Use a consistent naming convention and coding style throughout the application. This can make the code more readable and easier to navigate.
+
+* Document the code: Include comments and documentation throughout the code to explain what each part does and how it works. This can make it easier for others to understand and maintain the code.
+
+* Use version control: Use a version control system (such as Git) to track changes to the code over time. This can help to avoid conflicts and make it easier to roll back changes if necessary.
+
+* Test the application: Write unit tests and integration tests to ensure that the application works as intended. This can help to catch bugs and errors early in the development process.
+
+* Regarding the organization of the code itself, here are some tips:
+
+* Use a consistent folder structure: Organize the application into folders that represent different parts of the application, such as UI, server, data, and tests.
+
+* Use descriptive file names: Give each file a descriptive name that reflects its purpose and content.
+
+* Use functions and classes: Use functions and classes to group related code and perform specific tasks. This can help to keep the code organized and easier to understand.
+
+* Use comments and documentation: Include comments and documentation throughout the code to explain what each part does and how it works. This can make it easier for others to understand and maintain the code.
+</a>
+
 <a name="h_ML"> 
 
 # Machine Learning
