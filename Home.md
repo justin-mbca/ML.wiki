@@ -63,6 +63,24 @@
 * Use comments and documentation: Include comments and documentation throughout the code to explain what each part does and how it works. This can make it easier for others to understand and maintain the code.
 </a>
 
+<a name="h_Rtest">
+
+## R test - unit, integration, CI/CD
+
+* Unit tests and integration tests are essential for ensuring the quality of your R Shiny application. Here are some steps you can follow to write and run tests for your app:
+
+* Identify the critical functions and components of your app that require testing. This might include server functions, reactive expressions, and UI components.
+
+* Write unit tests for each function and component. Unit tests should be small, focused tests that validate the behavior of a single function or component. You can use the testthat package in R to write unit tests.
+
+* Write integration tests to validate the behavior of your app as a whole. Integration tests should cover the main use cases of your app and ensure that all components are working together correctly. You can use the shinytest package in R to write integration tests.
+
+* Set up a continuous integration (CI) system to run your tests automatically whenever changes are made to your app. You can use tools like Travis CI or CircleCI to automate your testing process.
+
+* Review the test results and fix any errors or failures that are identified. Be sure to rerun your tests after making changes to ensure that your app continues to work as expected.
+
+</a>
+
 <a name="h_ML"> 
 
 # Machine Learning
