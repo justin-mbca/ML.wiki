@@ -109,12 +109,13 @@
 
 Here are some daily machine learning resources you can follow:
 
-Machine Learning Mastery: A website that offers a variety of machine learning tutorials, courses, and resources for all levels of experience.
-Kaggle: A platform for machine learning competitions, datasets, and community forums.
-Towards Data Science: A platform for data science articles, tutorials, and community discussions.
-AI Weekly: A weekly newsletter featuring the latest artificial intelligence news, articles, and resources.
-Google AI Blog: A blog featuring the latest machine learning research and updates from Google.
-Additionally, following relevant social media accounts, joining relevant forums or groups, and attending relevant conferences or events can also be helpful in staying up-to-date with the latest developments and resources in machine learning. Some relevant accounts to follow on social media include:
+* Machine Learning Mastery: A website that offers a variety of machine learning tutorials, courses, and resources for all levels of experience.
+* Kaggle: A platform for machine learning competitions, datasets, and community forums.
+* Towards Data Science: A platform for data science articles, tutorials, and community discussions.
+* AI Weekly: A weekly newsletter featuring the latest artificial intelligence news, articles, and resources.
+* Google AI Blog: A blog featuring the latest machine learning research and updates from Google.
+* Additionally, following relevant social media accounts, joining relevant forums or groups, and attending relevant conferences or events can also be helpful in staying up-to-date with the latest developments and resources in machine learning. 
+* Some relevant accounts to follow on social media include:
 
 @kdnuggets on Twitter
 @machinelearnflx on Twitter
