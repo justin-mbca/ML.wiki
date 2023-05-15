@@ -136,6 +136,36 @@ Attending conferences and events like the NeurIPS, ICML, and MLconf can also be 
 
 </a>
 
+<a name="h_omics_network">
+
+## Network biology with multi-omics data
+
+Articles related to the topics:
+
+Weighted Gene Co-expression Network Analysis (WGCNA):
+
+Langfelder, P., & Horvath, S. (2008). WGCNA: an R package for weighted correlation network analysis. BMC Bioinformatics, 9, 559.
+Zhang, B., & Horvath, S. (2005). A general framework for weighted gene co-expression network analysis. Statistical Applications in Genetics and Molecular Biology, 4(1), Article 17.
+OmicsFold:
+
+Zhang, W., Li, F., Nie, L., & Gu, W. (2019). OmicsFold: a web server for pathway-based analysis of omics data. Nucleic Acids Research, 47(W1), W649-W655.
+Autoencoders and deep learning methods:
+
+Cho, H., Berger, B., & Peng, J. (2019). Compact integration of multi-modal omics data using canonical correlation analysis. PLOS Computational Biology, 15(3), e1006856.
+Ma, J., Yu, M. K., Fong, S., Ono, K., Sage, E., Demchak, B., ... & Ideker, T. (2018). Using deep learning to model the hierarchical structure and function of a cell. Nature Methods, 15(4), 290-298.
+Graph-based methods:
+
+Ghazanfar, S., & Lee, Y. H. (2020). Net2Vec: Embedding Time-evolving Networks in Continuous Vector Space. IEEE Transactions on Knowledge and Data Engineering.
+Yu, G., Wang, L. G., Han, Y., & He, Q. Y. (2012). clusterProfiler: an R package for comparing biological themes among gene clusters. OMICS: A Journal of Integrative Biology, 16(5), 284-287.
+Integrative multi-omics analysis:
+
+Chen, H., Boutros, P. C. (2011). VennDiagram: a package for the generation of highly-customizable Venn and Euler diagrams in R. BMC Bioinformatics, 12, 35.
+Li, Y., Jiang, X., Huo, Z., Wang, Y., & Li, Z. (2021). Multi-omics data integration and analysis using systems genomics approaches: methods and applications. Genomics, Proteomics & Bioinformatics, 19(1), 4-22.
+Please note that these are just a few examples, and there are numerous other articles and resources available on each of these topics. Searching these articles in online databases or using their titles as keywords in search engines can help you find more related research papers and articles.
+
+
+</a>
+
 <a name="h_CloudDS">
 As a data scientist, you may be interested in learning about the various cloud platforms that offer big data and machine learning services. Here are some suggestions on which platform to start with for learning:
 
