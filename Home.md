@@ -152,42 +152,43 @@ an overview of the mathematics and statistical theories that underpin various ma
 > * Mathematics: Linear algebra, matrix operations, optimization techniques (e.g., least squares).
 > * Statistics: Ordinary least squares, hypothesis testing, confidence intervals.
 
-1. Logistic Regression:
+2. Logistic Regression:
 
 > Mathematics: Similar to linear regression, but with a logistic or sigmoid activation function.
 > Statistics: Maximum likelihood estimation, odds ratios, logistic distribution.
-Decision Trees:
+3. Decision Trees:
 
 Mathematics: Information theory, entropy, conditional probability, tree data structures.
 Statistics: Gini impurity, information gain, chi-square test.
-Random Forests:
+4. Random Forests:
 
 Mathematics: Ensemble learning, averaging predictions from multiple decision trees.
 Statistics: Bootstrap aggregating (bagging), random subspace method.
-Support Vector Machines (SVM):
+5. Support Vector Machines (SVM):
 
 Mathematics: Linear algebra, convex optimization, kernel methods.
 Statistics: Structural risk minimization, maximum margin, support vectors.
-Naive Bayes:
+6. Naive Bayes:
 
 Mathematics: Bayes' theorem, conditional probability, independence assumption.
 Statistics: Probability theory, likelihood estimation, naive assumption.
-K-Nearest Neighbors (KNN):
+7. K-Nearest Neighbors (KNN):
 
 Mathematics: Distance metrics (e.g., Euclidean distance), k-d trees.
 Statistics: Nearest neighbor search, majority voting, distance-based classifiers.
-Neural Networks (including CNN and RNN):
+8. Neural Networks (including CNN and RNN):
 
 Mathematics: Linear algebra, calculus, activation functions, backpropagation.
 Statistics: Gradient descent, optimization algorithms, regularization techniques.
-Clustering Algorithms:
+9. Clustering Algorithms:
 
 Mathematics: Distance metrics, similarity measures, partitioning algorithms (e.g., K-means), density estimation.
 Statistics: Clustering evaluation metrics (e.g., silhouette coefficient), clustering validity indices.
-Reinforcement Learning:
+10. Reinforcement Learning:
 
 Mathematics: Markov decision processes, dynamic programming, Bellman equations.
 Statistics: Exploration-exploitation trade-off, value iteration, policy iteration.
+
 In addition to these core theories, machine learning algorithms often rely on concepts from probability theory, statistical inference, hypothesis testing, and optimization. Understanding these mathematical and statistical foundations can help in developing a deeper understanding of the algorithms, their behavior, and their limitations.
 
 It's worth noting that while a good grasp of these theories is valuable, many machine learning libraries and frameworks provide high-level implementations that abstract away the underlying mathematical details. Nonetheless, a solid understanding of the theories can assist in troubleshooting, algorithm selection, and customization for specific use cases.
