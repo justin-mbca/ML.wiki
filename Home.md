@@ -1,4 +1,33 @@
 <a id="top"></a>
+
+<input type="text" id="search-input" placeholder="Search...">
+
+<script src="../../lunr.js">
+
+var index;
+$.getJSON('../../lunr-index.js', function (data) {
+  index = lunr.Index.load(data);
+});
+
+function performSearch() {
+  var query = document.getElementById('search-input').value;
+  var results = index.search(query);
+  
+  // Display the search results
+  var searchResultsContainer = document.getElementById('search-results');
+  searchResultsContainer.innerHTML = ''; // Clear previous results
+  for (var i = 0; i < results.length; i++) {
+    var resultItem = document.createElement('div');
+    resultItem.textContent = results[i].ref; // Use the 'ref' property to display the page or document identifier
+    searchResultsContainer.appendChild(resultItem);
+  }
+}
+
+var searchButton = document.getElementById('search-button');
+searchButton.addEventListener('click', performSearch);
+
+</script>
+
 <a name="h_python">
 
 # Python:
