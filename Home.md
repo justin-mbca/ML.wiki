@@ -1,5 +1,6 @@
+<html>
 <a id="top"></a>
-
+<body>
 <input type="text" id="search-input" placeholder="Search...">
 
 <script src="../../lunr.js">
@@ -23,10 +24,21 @@ function performSearch() {
   }
 }
 
+</script>
+
 var searchButton = document.getElementById('search-button');
 searchButton.addEventListener('click', performSearch);
 
+<script>
+function greetUser() {
+  var username = prompt("Please enter your name:");
+  if (username) {
+    alert("Hello, " + username + "!");
+  }
+}
 </script>
+
+<button onclick="greetUser()">Click me to greet</button>
 
 <a name="h_python">
 
@@ -518,3 +530,5 @@ If you have more specific questions or need assistance with any particular aspec
     }
   }
 </script>
+
+</html>
