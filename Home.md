@@ -154,40 +154,48 @@ an overview of the mathematics and statistical theories that underpin various ma
 
 2. Logistic Regression:
 
-> Mathematics: Similar to linear regression, but with a logistic or sigmoid activation function.
-> Statistics: Maximum likelihood estimation, odds ratios, logistic distribution.
+> * Mathematics: Similar to linear regression, but with a logistic or sigmoid activation function.
+> * Statistics: Maximum likelihood estimation, odds ratios, logistic distribution.
+
 3. Decision Trees:
 
-Mathematics: Information theory, entropy, conditional probability, tree data structures.
-Statistics: Gini impurity, information gain, chi-square test.
+> * Mathematics: Information theory, entropy, conditional probability, tree data structures.
+> * Statistics: Gini impurity, information gain, chi-square test.
+
 4. Random Forests:
 
-Mathematics: Ensemble learning, averaging predictions from multiple decision trees.
-Statistics: Bootstrap aggregating (bagging), random subspace method.
+> * Mathematics: Ensemble learning, averaging predictions from multiple decision trees.
+> * Statistics: Bootstrap aggregating (bagging), random subspace method.
+
 5. Support Vector Machines (SVM):
 
-Mathematics: Linear algebra, convex optimization, kernel methods.
-Statistics: Structural risk minimization, maximum margin, support vectors.
+> * Mathematics: Linear algebra, convex optimization, kernel methods.
+> * Statistics: Structural risk minimization, maximum margin, support vectors.
+
 6. Naive Bayes:
 
-Mathematics: Bayes' theorem, conditional probability, independence assumption.
-Statistics: Probability theory, likelihood estimation, naive assumption.
+> * Mathematics: Bayes' theorem, conditional probability, independence assumption.
+> * Statistics: Probability theory, likelihood estimation, naive assumption.
+
 7. K-Nearest Neighbors (KNN):
 
-Mathematics: Distance metrics (e.g., Euclidean distance), k-d trees.
-Statistics: Nearest neighbor search, majority voting, distance-based classifiers.
+> * Mathematics: Distance metrics (e.g., Euclidean distance), k-d trees.
+> * Statistics: Nearest neighbor search, majority voting, distance-based classifiers.
+
 8. Neural Networks (including CNN and RNN):
 
-Mathematics: Linear algebra, calculus, activation functions, backpropagation.
-Statistics: Gradient descent, optimization algorithms, regularization techniques.
+> * Mathematics: Linear algebra, calculus, activation functions, backpropagation.
+> * Statistics: Gradient descent, optimization algorithms, regularization techniques.
+
 9. Clustering Algorithms:
 
-Mathematics: Distance metrics, similarity measures, partitioning algorithms (e.g., K-means), density estimation.
-Statistics: Clustering evaluation metrics (e.g., silhouette coefficient), clustering validity indices.
+> * Mathematics: Distance metrics, similarity measures, partitioning algorithms (e.g., K-means), density estimation.
+> * Statistics: Clustering evaluation metrics (e.g., silhouette coefficient), clustering validity indices.
+
 10. Reinforcement Learning:
 
-Mathematics: Markov decision processes, dynamic programming, Bellman equations.
-Statistics: Exploration-exploitation trade-off, value iteration, policy iteration.
+> * Mathematics: Markov decision processes, dynamic programming, Bellman equations.
+> * Statistics: Exploration-exploitation trade-off, value iteration, policy iteration.
 
 In addition to these core theories, machine learning algorithms often rely on concepts from probability theory, statistical inference, hypothesis testing, and optimization. Understanding these mathematical and statistical foundations can help in developing a deeper understanding of the algorithms, their behavior, and their limitations.
 
