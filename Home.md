@@ -1,3 +1,4 @@
+<a id="top"></a>
 <a name="h_python">
 
 # Python:
@@ -111,6 +112,8 @@
 
 </a>
 
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
+
 <a name="h_ML"> 
 
 # Machine Learning
@@ -199,6 +202,8 @@ Please note that these are just a few examples, and there are numerous other art
 
 </a>
 
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
+
 <a name="h_CloudDS">
 
 ## Cloud platforms for Data Scientist
@@ -241,3 +246,17 @@ As a senior data analyst, understanding finance/accounting principles helps you 
 
 If you have more specific questions or need assistance with any particular aspect, please feel free to ask!
 </a>
+
+<script>
+  window.onscroll = function() {scrollFunction()};
+  
+  function scrollFunction() {
+    var backButton = document.querySelector('a[href="#top"]');
+    
+    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+      backButton.style.display = "block";
+    } else {
+      backButton.style.display = "none";
+    }
+  }
+</script>
