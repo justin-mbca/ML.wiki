@@ -6,6 +6,7 @@
   * [R Class](#h_Rclass)
 * [Machine Learning Resources](#h_ML)
   * [Mathematics and Statistics theories of ML](#h_MLTheory)
+  * [Mathematics formulas of ML](#h_MLMathFormula)
   * [AI and ML algorithm and applications](#h_AIMLAlgApp)
   * [AI and Machine Learning Application in Pharmaceutical](#h_AIML_application)
 * [AI Drug Discovery](#h_AIDrug)
