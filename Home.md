@@ -154,8 +154,8 @@ an overview of the mathematics and statistical theories that underpin various ma
 
 1. Logistic Regression:
 
-Mathematics: Similar to linear regression, but with a logistic or sigmoid activation function.
-Statistics: Maximum likelihood estimation, odds ratios, logistic distribution.
+> Mathematics: Similar to linear regression, but with a logistic or sigmoid activation function.
+> Statistics: Maximum likelihood estimation, odds ratios, logistic distribution.
 Decision Trees:
 
 Mathematics: Information theory, entropy, conditional probability, tree data structures.
