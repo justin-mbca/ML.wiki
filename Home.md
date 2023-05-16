@@ -35,6 +35,8 @@
 * Applied Spatial Data Analysis with R - This book by Roger Bivand, Edzer Pebesma, and Virgilio Gómez-Rubio provides an introduction to spatial data analysis, with examples and exercises in R.
 </a>
 
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
+
 <a name="h_Rshiny">
 
 ## How to organize R shiny app (modularized)
@@ -64,6 +66,8 @@
 * Use comments and documentation: Include comments and documentation throughout the code to explain what each part does and how it works. This can make it easier for others to understand and maintain the code.
 </a>
 
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
+
 <a name="h_Rtest">
 
 ## R test - unit, integration, CI/CD
@@ -86,9 +90,9 @@
 * How to create a requirements.txt file in the project directory listing the necessary dependencies above described?
 * How to setup macOS runner
 * Self-hosted runner runs-on: self-hosted
-
-
 </a>
+
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
 
 <a name="h_Rclass">
 
@@ -170,6 +174,8 @@ Additionally, AI and machine learning find applications in diverse fields such a
 
 </a>
 
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
+
 <a name="h_AIML_application">
 
 ## AI and Machine Learning Application
@@ -192,6 +198,8 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
 
 * To apply and develop AI/ML approaches on pharmaceutical research datasets, it is essential to have a strong understanding of the data, domain knowledge, and appropriate evaluation metrics. Additionally, keeping up with the latest advancements and research in AI/ML methods for pharmaceutical applications can help in selecting appropriate techniques and achieving meaningful results.
 </a>
+
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
 
 <a name="h_AIDrug">
 
@@ -266,6 +274,8 @@ As a **senior data analyst**, it's important to have a working fluency in financ
 Process Mapping:
 
 </a>
+
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
 
 <a name="h_ProcessMapping">
 
