@@ -201,6 +201,66 @@ In addition to these core theories, machine learning algorithms often rely on co
 
 It's worth noting that while a good grasp of these theories is valuable, many machine learning libraries and frameworks provide high-level implementations that abstract away the underlying mathematical details. Nonetheless, a solid understanding of the theories can assist in troubleshooting, algorithm selection, and customization for specific use cases.
 
+</a>
+
+[Mathematics formulas of ML](#h_MLMathFormula)
+
+<a name="h_MLMathFormula">
+
+## Mathematics formulas of ML algorithm
+
+some mathematical formulas that are commonly associated with each machine learning algorithm:
+
+1. Linear Regression:
+
+> Model: y = β₀ + β₁x₁ + β₂x₂ + ... + βₚxₚ
+> Cost Function (Ordinary Least Squares): J(β) = (1/2m) ∑(yᵢ - ŷᵢ)²
+
+2. Logistic Regression:
+
+> Model: p = 1 / (1 + e^-(β₀ + β₁x₁ + β₂x₂ + ... + βₚxₚ))
+> Cost Function (Log Loss): J(β) = -(1/m) ∑[yᵢlog(ŷᵢ) + (1 - yᵢ)log(1 - ŷᵢ)]
+
+3. Decision Trees:
+
+> Entropy: H(S) = -∑(pᵢlog₂(pᵢ))
+> Information Gain: IG(S, A) = H(S) - ∑((|Sᵥ|/|S|)H(Sᵥ))
+
+4. Random Forests:
+
+> Ensemble Learning: ŷ = mode(ŷ₁, ŷ₂, ..., ŷₙ)
+
+5. Support Vector Machines (SVM):
+
+> Decision Boundary: wᵀx + b = 0
+> Margin: 2/‖w‖
+
+6. Naive Bayes:
+
+> Naive Bayes Rule: P(y|X) = (P(X|y)P(y)) / P(X)
+
+7. K-Nearest Neighbors (KNN):
+
+> Distance Metric: d(x, xᵢ) = √(∑(xⱼ - xᵢⱼ)²)
+
+8. Neural Networks:
+
+> Forward Propagation: a = σ(Wx + b)
+> Backpropagation (Gradient Descent): ΔW = α∂J/∂W, Δb = α∂J/∂b
+
+9. Clustering Algorithms:
+
+> K-Means: J = ∑‖x - μᵢ‖²
+> DBSCAN: Core points, Border points, Noise points
+
+10. Reinforcement Learning:
+
+> Value Iteration: V(s) = maxᵢ(R(s, a) + γ∑P(s' | s, a)V(s'))
+> Q-Learning: Q(s, a) ← (1 - α)Q(s, a) + α(R(s, a) + γmaxᵢQ(s', a'))
+
+These formulas represent key concepts or calculations associated with each algorithm. They involve mathematical notation, such as summation (∑), logarithms (log), exponential (e), and vectors/parameters (β, w, b, x). Understanding these mathematical formulas helps in comprehending the underlying principles and algorithms employed in machine learning.
+
+It's important to note that these formulas provide a general overview, and there may be additional variations or extensions of the formulas depending on specific implementations or modifications to the algorithms.
 
 </a>
 
