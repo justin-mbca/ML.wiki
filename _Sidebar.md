@@ -9,4 +9,5 @@
 * [AI Drug Discovery](#h_AIDrug)
 * [Network analysis of multi-omics data](#h_omics_network)
 * [Cloud platform Data Scientist](#h_CloudDS)
+* [Finance/Accounting Principle](#h_Finance/Accounting)
 
