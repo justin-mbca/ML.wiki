@@ -203,7 +203,7 @@ It's worth noting that while a good grasp of these theories is valuable, many ma
 
 </a>
 
-[Mathematics formulas of ML](#h_MLMathFormula)
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
 
 <a name="h_MLMathFormula">
 
@@ -263,6 +263,70 @@ These formulas represent key concepts or calculations associated with each algor
 It's important to note that these formulas provide a general overview, and there may be additional variations or extensions of the formulas depending on specific implementations or modifications to the algorithms.
 
 </a>
+
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
+
+<a name="h_MLMathStatsFormula">
+
+## Math and Statistics formulas of ML
+
+some mathematics and statistics formulas related to the theories underlying each machine learning algorithm:
+
+1. Linear Regression:
+
+* Mathematics: β = (XᵀX)⁻¹Xᵀy (Closed-form solution)
+* Statistics: Standard error, t-statistics, p-values for coefficients
+
+2. Logistic Regression:
+
+* Mathematics: β = argmax(log-likelihood) (Maximum likelihood estimation)
+* Statistics: Odds ratios, Wald test, likelihood ratio test
+
+3. Decision Trees:
+
+* Mathematics: Information gain, Gini impurity calculation
+* Statistics: Chi-square test, p-values for split evaluation
+
+4. Random Forests:
+
+* Mathematics: Ensemble averaging of decision trees
+
+5. Support Vector Machines (SVM):
+
+* Mathematics: Convex optimization problem, Lagrange multipliers
+* Statistics: Margin, support vectors, kernel functions
+
+6. Naive Bayes:
+
+* Mathematics: Bayes' theorem, conditional probability
+* Statistics: Prior probabilities, posterior probabilities
+
+7. K-Nearest Neighbors (KNN):
+
+* Mathematics: Distance metrics (e.g., Euclidean distance, Manhattan distance)
+
+8. Neural Networks:
+
+* Mathematics: Forward propagation, activation functions (e.g., sigmoid, ReLU)
+* Statistics: Backpropagation, gradient descent, weight initialization
+
+9. Clustering Algorithms:
+
+* Mathematics: Distance metrics (e.g., Euclidean distance), centroid calculation
+* Statistics: Cluster evaluation metrics (e.g., silhouette coefficient, Dunn index)
+
+10. Reinforcement Learning:
+
+* Mathematics: Markov decision processes, Bellman equations
+* Statistics: Value iteration, Q-learning, policy evaluation
+
+These formulas represent the underlying mathematical and statistical concepts used in each machine learning algorithm. They involve various mathematical operations, optimization techniques, probability calculations, and statistical tests. Understanding these formulas helps in grasping the theoretical foundations and computational principles of each algorithm.
+
+It's worth noting that the specific formulas and equations can vary depending on the specific variations or modifications of the algorithms, as well as the problem at hand.
+
+</a>
+
+<a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
 
 <a name="h_AIMLAlgApp">
 
