@@ -141,7 +141,6 @@ Here are some daily machine learning resources you can follow:
 Attending conferences and events like the NeurIPS, ICML, and MLconf can also be valuable in staying up-to-date with the latest research and trends in machine learning.
 </a>
 
-[AI and ML algorithm and applications](#h_AIMLAlgApp)
 <a name="h_AIMLAlgApp">
 
 ## AI/ML algorithm and application
