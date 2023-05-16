@@ -79,6 +79,14 @@
 
 * Review the test results and fix any errors or failures that are identified. Be sure to rerun your tests after making changes to ensure that your app continues to work as expected.
 
+### GPT Search 
+* Python integration test and CI/CD  with real code example in Mac System
+* connecting Github and VS Code Python code
+* How to create a requirements.txt file in the project directory listing the necessary dependencies above described?
+* How to setup macOS runner
+* Self-hosted runner runs-on: self-hosted
+
+
 </a>
 
 <a name="h_Rclass">
