@@ -13,6 +13,7 @@
 * [AI Drug Discovery](#h_AIDrug)
 * [Network analysis of multi-omics data](#h_omics_network)
 * [Network pipeline for drug discovery](#h_NetworkDrugDiscovery)
+* [Network construction](#h_networkConstruction)
 * [Cloud platform Data Scientist](#h_CloudDS)
 * [Finance/Accounting Principle](#h_Finance/Accounting)
 * [Process Mapping](#h_ProcessMapping)
