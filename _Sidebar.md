@@ -12,6 +12,7 @@
   * [AI and Machine Learning Application in Pharmaceutical](#h_AIML_application)
 * [AI Drug Discovery](#h_AIDrug)
 * [Network analysis of multi-omics data](#h_omics_network)
+* [Network pipeline for drug discovery](#h_NetworkDrugDiscovery)
 * [Cloud platform Data Scientist](#h_CloudDS)
 * [Finance/Accounting Principle](#h_Finance/Accounting)
 * [Process Mapping](#h_ProcessMapping)
