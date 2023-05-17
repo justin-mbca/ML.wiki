@@ -482,7 +482,7 @@ It's important to note that drug discovery is a complex and iterative process, a
 
 </a>
 
-<a name="h_networkConstruction>
+<a name="h_networkConstruction">
 
 ## Network Construction
 
