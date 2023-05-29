@@ -573,7 +573,7 @@ If you have more specific questions or need assistance with any particular aspec
 
     * NiFi Architecture
 
-![NiFi Architecture](NiFi Architecture.png)
+![NiFi Architecture](https://github.com/justin-mbca/ML/blob/main/NiFi%20Architecture.png)
 
 * [Apache NiFi](https://nifi.apache.org/docs/nifi-docs/html/getting-started.html#for-linuxmacos-users)
 
