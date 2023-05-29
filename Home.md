@@ -562,6 +562,22 @@ As a senior data analyst, understanding finance/accounting principles helps you 
 If you have more specific questions or need assistance with any particular aspect, please feel free to ask!
 </a>
 
+
+<a name="h_ETL">
+
+## ETL tool
+
+* [Apache NiFi](https://nifi.apache.org/docs/nifi-docs/html/getting-started.html#for-linuxmacos-users)
+
+  * Data flow 
+    * Processor (component of data flow): Getfile, LogAttributes, Input and Output Ports, Funnels, Process Groups, and Remote Process Groups.
+    * These Processors provide capabilities to ingest data from numerous different systems, route, transform, process, split, and aggregate data, and distribute data to many systems.
+
+
+<a>
+
+</a>
+
 <script>
   window.onscroll = function() {scrollFunction()};
   
