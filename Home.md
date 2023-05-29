@@ -397,14 +397,14 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
 
   1. **Computer Vision**
 
-    * Depth Estimation
-    * Image classification
-    * Object detection
-    * Image segmentation
-    * Image to image
-    * Unconditional Image generation
-    * Video classification
-    * Zero-shot image classification
+*     * Depth Estimation
+*     * Image classification
+*     * Object detection
+*     * Image segmentation
+*     * Image to image
+*     * Unconditional Image generation
+*     * Video classification
+*     * Zero-shot image classification
 
   2. **NLP**
 
