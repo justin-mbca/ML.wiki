@@ -393,24 +393,50 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
 
 <a name="h_HFace">
 
-# Hugging Face AI
+# **Hugging Face AI**
 
-1. Computer Vision
-  * 
-2. NLP
-3. Audio
-4. Tabular
-5. Reinforcement Learning (including Robotics)
-6. Multimodal
-  * Feature Extraction
-  * Text to image
-  * Image to text
-  * Text to video
-  * Visual Question Answering
-  * Document Question Answering
-  * Graph Machine Learning
-
-
+  1. **Computer Vision**
+    * Depth Estimation
+    * Image classification
+    * Object detection
+    * Image segmentation
+    * Image to image
+    * Unconditional Image generation
+    * Video classification
+    * Zero-shot image classification
+  2. **NLP**
+    * Text classification
+    * Token classification
+    * Table question answering
+    * Question answering
+    * Zero-shot classification
+    * Translation
+    * Summarization
+    * Conversational
+    * Text Generation
+    * Text2Text generation
+    * Fill-mask
+    * Sentence Similarity
+  3. **Audio**
+    * Text-to-speech
+    * Automatic speech recognition
+    * Audio to audio
+    * Audio classification
+    * Voice Activity Detection
+  4. **Tabular**
+    * Tabular classification
+    * Tabular regression
+  5. **Reinforcement Learning** (including Robotics)
+    * Reinforcement learning
+    * Robotics
+  6. **Multimodal**
+    * Feature Extraction
+    * Text to image
+    * Image to text
+    * Text to video
+    * Visual Question Answering
+    * Document Question Answering
+    * Graph Machine Learning
 </a>
 
 <a name="h_AIDrug">
