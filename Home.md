@@ -431,23 +431,23 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
 
   4. **Tabular**
 
-    * Tabular classification
-    * Tabular regression
+      * Tabular classification
+      * Tabular regression
 
   5. **Reinforcement Learning** (including Robotics)
 
-    * Reinforcement learning
-    * Robotics
+      * Reinforcement learning
+      * Robotics
 
   6. **Multimodal**
 
-    * Feature Extraction
-    * Text to image
-    * Image to text
-    * Text to video
-    * Visual Question Answering
-    * Document Question Answering
-    * Graph Machine Learning
+      * Feature Extraction
+      * Text to image
+      * Image to text
+      * Text to video
+      * Visual Question Answering
+      * Document Question Answering
+      * Graph Machine Learning
 
 </a>
 
