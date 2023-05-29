@@ -396,6 +396,7 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
 # **Hugging Face AI**
 
   1. **Computer Vision**
+
     * Depth Estimation
     * Image classification
     * Object detection
@@ -404,7 +405,9 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
     * Unconditional Image generation
     * Video classification
     * Zero-shot image classification
+
   2. **NLP**
+
     * Text classification
     * Token classification
     * Table question answering
@@ -417,19 +420,27 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
     * Text2Text generation
     * Fill-mask
     * Sentence Similarity
+
   3. **Audio**
+
     * Text-to-speech
     * Automatic speech recognition
     * Audio to audio
     * Audio classification
     * Voice Activity Detection
+
   4. **Tabular**
+
     * Tabular classification
     * Tabular regression
+
   5. **Reinforcement Learning** (including Robotics)
+
     * Reinforcement learning
     * Robotics
+
   6. **Multimodal**
+
     * Feature Extraction
     * Text to image
     * Image to text
@@ -437,6 +448,7 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
     * Visual Question Answering
     * Document Question Answering
     * Graph Machine Learning
+
 </a>
 
 <a name="h_AIDrug">
