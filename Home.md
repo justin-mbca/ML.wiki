@@ -390,6 +390,29 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
 
 <a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
 
+
+<a name="h_HFace">
+
+# Hugging Face AI
+
+1. Computer Vision
+  * 
+2. NLP
+3. Audio
+4. Tabular
+5. Reinforcement Learning (including Robotics)
+6. Multimodal
+  * Feature Extraction
+  * Text to image
+  * Image to text
+  * Text to video
+  * Visual Question Answering
+  * Document Question Answering
+  * Graph Machine Learning
+
+
+</a>
+
 <a name="h_AIDrug">
 
 # AI Drug Discovery
