@@ -10,6 +10,7 @@
   * [Math and Statistics formulas of ML](#h_MLMathStatsFormula)
   * [AI and ML algorithm and applications](#h_AIMLAlgApp)
   * [AI and Machine Learning Application in Pharmaceutical](#h_AIML_application)
+* [Hugging Face AI](#h_HFace)
 * [AI Drug Discovery](#h_AIDrug)
 * [Network analysis of multi-omics data](#h_omics_network)
 * [Network pipeline for drug discovery](#h_NetworkDrugDiscovery)
