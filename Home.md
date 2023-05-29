@@ -731,18 +731,6 @@ If you have more specific questions or need assistance with any particular aspec
 <a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
 
 
-<script>
-  window.onscroll = function() {scrollFunction()};
-  
-  function scrollFunction() {
-    var backButton = document.querySelector('a[href="#top"]');
-    
-    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
-      backButton.style.display = "block";
-    } else {
-      backButton.style.display = "none";
-    }
-  }
-</script>
+
 
 </html>
