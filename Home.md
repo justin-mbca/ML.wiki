@@ -591,6 +591,21 @@ As a data scientist, you may be interested in learning about the various cloud p
 All three cloud platforms offer extensive documentation, tutorials, and training materials for their big data and machine learning services. You may want to consider your existing skills, the types of projects you want to work on, and the community support available for each platform when making your decision.
 </a>
 
+<a name="h_ScSeq">
+
+# Single cell sequencing
+
+* Application: resolve problems that bulk sequencing cannot
+  - heterogeneous samples
+  - rare cell types
+  - cell lineage relationships
+  - mosaicism of somatic tissues
+  - analysis of microbes that cannot be cultured
+  - disease evolution can be elucidated via ScSeq  
+
+
+</a>
+
 <a name="h_FinanceAccounting">
 
 ## Finance/Accounting Principles
