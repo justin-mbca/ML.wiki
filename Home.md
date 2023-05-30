@@ -614,6 +614,7 @@ All three cloud platforms offer extensive documentation, tutorials, and training
 * Limitation
   - SNPs hard to be detected due to the scant amount of DNA extracted from Sc - coverage is low even after PCR.
   - CNV also poses the problem of identifying false CNVs that conceal the real CNVs. To solve this, when patterns can be generated from false CNVs, algorithms can detect and eradicate this noise to produce true variants.[[19]](https://en.wikipedia.org/wiki/Single-cell_sequencing#cite_note-Ning-19)
+    * [Strand-seq](https://en.wikipedia.org/wiki/Single-cell_DNA_template_strand_sequencing) overcomes limitations of methods based on whole genome amplification for genetic variant calling: Since Strand-seq does not require reads (or read pairs) transversing the boundaries (or breakpoints) of CNVs or copy-balanced structural variant classes. The method does not detect variants smaller than 200kb in size, such as [mobile element insertions](https://en.wikipedia.org/wiki/Mobile_genetic_elements).
 
 
 </a>
