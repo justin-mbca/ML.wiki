@@ -605,6 +605,7 @@ All three cloud platforms offer extensive documentation, tutorials, and training
   
 ![Singe cell genome sequencing workflow](https://github.com/justin-mbca/ML/blob/main/Single_Cell_Genome_Sequencing_Workflow.pdf.jpg)
 
+![Singe cell genome sequencing workflow](https://upload.wikimedia.org/wikipedia/commons/b/b8/Single_Cell_Genome_Sequencing_Workflow.pdf)
 
 
 </a>
