@@ -618,6 +618,13 @@ All three cloud platforms offer extensive documentation, tutorials, and training
 
 ![Single cell RNAseq Workflow](https://github.com/justin-mbca/ML/blob/main/ScRNA-Seq_workflow.jpg)
 
+## [Single-cell transcriptomics](https://en.wikipedia.org/wiki/Single-cell_transcriptomics)
+  * The purpose of single cell transcriptomics is to determine what genes are being expressed in each cell.
+  * To study gene dynamics, RNA splicing, and cell typing
+    - Gene dynamics are usually studied to determine what changes in gene expression affect different cell characteristics. For example, this type of transcriptomic analysis has often been used to study embryonic development. 
+    - RNA splicing studies are focused on understanding the regulation of different [transcript isoforms](https://en.wikipedia.org/wiki/Alternative_splicing). 
+    - Single cell transcriptomics has also been used for cell typing, where the genes expressed in a cell are used to identify types of cells. The main goal in cell typing is to find a way to **determine the identity of cells that don't have known** [genetic markers](https://en.wikipedia.org/wiki/Genetic_marker).[[1]](https://en.wikipedia.org/wiki/Single-cell_analysis#cite_note-:0-1)
+
 </a>
 
 <a name="h_FinanceAccounting">
