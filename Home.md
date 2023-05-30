@@ -603,7 +603,8 @@ All three cloud platforms offer extensive documentation, tutorials, and training
   - analysis of microbes that cannot be cultured
   - disease evolution can be elucidated via ScSeq  
   
-[[Single_Cell_Genome_Sequencing_Workflow.pdf.jpg|alt=singe cell genome sequencing workflow]]
+![Singe cell genome sequencing workflow](https://github.com/justin-mbca/ML/blob/main/Single_Cell_Genome_Sequencing_Workflow.pdf.jpg)
+
 
 
 </a>
