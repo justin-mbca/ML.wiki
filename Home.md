@@ -607,7 +607,7 @@ All three cloud platforms offer extensive documentation, tutorials, and training
 
 * [Multiple displacement amplification (MDA)](https://en.wikipedia.org/wiki/Multiple_displacement_amplification) is a widely used technique, enabling amplifying [femtograms](https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)#femtogram) of DNA from bacterium to [micrograms](https://en.wikipedia.org/wiki/Microgram) for sequencing.
 
-![List of single cell omics methods](https://en.wikipedia.org/wiki/List_of_single_cell_omics_methods)
+![List of single cell omics methods](https://en.wikipedia.org/wiki/List_of_single_cell_omics_methods#List)
 
 * Limitation
   - SNPs hard to be detected due to the scant amount of DNA extracted from Sc - coverage is low even after PCR.
