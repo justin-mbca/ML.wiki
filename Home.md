@@ -605,6 +605,8 @@ All three cloud platforms offer extensive documentation, tutorials, and training
   
 ![Singe cell genome sequencing workflow](https://github.com/justin-mbca/ML/blob/main/Single_Cell_Genome_Sequencing_Workflow.pdf.jpg)
 
+[Singe cell genome sequencing workflow](https://en.wikipedia.org/wiki/File:Single_Cell_Genome_Sequencing_Workflow.pdf)
+
 * [Multiple displacement amplification (MDA)](https://en.wikipedia.org/wiki/Multiple_displacement_amplification) is a widely used technique, enabling amplifying [femtograms](https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)#femtogram) of DNA from bacterium to [micrograms](https://en.wikipedia.org/wiki/Microgram) for sequencing.
 
 [List of single cell omics methods](https://en.wikipedia.org/wiki/List_of_single_cell_omics_methods#List)
