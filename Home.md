@@ -408,6 +408,9 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
 
   2. **NLP**
 
+     *  [Transformers](https://huggingface.co/transformers/v2.11.0/index.html)
+       - Transformers (formerly known as pytorch-transformers and pytorch-pretrained-bert) provides general-purpose architectures (BERT, GPT-2, RoBERTa, XLM, DistilBert, XLNet…) for **Natural Language Understanding** (NLU) and **Natural Language Generation** (NLG) with over 32+ pretrained models in 100+ languages and deep interoperability between TensorFlow 2.0 and PyTorch.
+
      *  Text classification
      *  Token classification
      *  Table question answering
@@ -420,6 +423,8 @@ Applying and developing artificial intelligence and machine learning (**AI/ML**)
      *  Text2Text generation
      *  Fill-mask
      *  Sentence Similarity
+
+
 
   3. **Audio**
 
