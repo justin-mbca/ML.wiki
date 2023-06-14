@@ -841,6 +841,9 @@ If you have more specific questions or need assistance with any particular aspec
 
 <a name="h_PowerBI">
 
+## Power BI
+
+* [Visualization types](https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a)
 </a>
 
 <a href="#top" style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background-color: #333; color: #fff; text-decoration: none; display: none;">Back to Top</a>
